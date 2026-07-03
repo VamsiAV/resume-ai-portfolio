@@ -1,4 +1,4 @@
-import type { ResumeData } from '../types/resumeData';  
+import type { ResumeData } from '../types/ResumeData';  
 const BASE_URL = 'http://localhost:8080/api/resume';
 export const uploadResume = async (file:File): Promise<ResumeData> => {
   // console.log('Uploading file:', file);
